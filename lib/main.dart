@@ -14,7 +14,6 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
- 
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
@@ -34,6 +33,6 @@ class OnboardingScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  Text('This is our project RedDrop');
+    return Text('This is our project RedDrop');
   }
 }
