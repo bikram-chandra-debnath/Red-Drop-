@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:red_drop/utilities/constants/color.dart';
+import 'package:red_drop/core/constants/color.dart';
 
 class AppTextTheme{
 

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:red_drop/utilities/constants/color.dart';
-import 'package:red_drop/utilities/constants/size.dart';
+import 'package:red_drop/core/constants/color.dart';
+import 'package:red_drop/core/constants/size.dart';
 
 class AppbarTheme {
   AppbarTheme._();

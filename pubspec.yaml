@@ -29,6 +29,7 @@ dependencies:
 # ------[State Management]-------
 
   get: 
+  go_router: ^18.1.4
   
 
 

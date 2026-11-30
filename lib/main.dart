@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:red_drop/utilities/theme/theme.dart';
+import 'package:red_drop/core/theme/theme.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,7 +16,7 @@ class _MyAppState extends State<MyApp> {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: AppTheme.lightMode,
