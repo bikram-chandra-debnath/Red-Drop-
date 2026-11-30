@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:lottie/lottie.dart';
+import 'package:red_drop/core/constants/animtaions.dart';
+import 'package:red_drop/core/constants/size.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
@@ -10,14 +13,22 @@ class SplashPage extends StatefulWidget {
 class _SplashPageState extends State<SplashPage> {
   @override
   void initState() {
-    Future.delayed(Duration(seconds: 3,), () {
-      
-    },);
+    Future.delayed(Duration(seconds: 3), () {});
     super.initState();
   }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold();
+    return Scaffold(
+      
+      body: Center(
+        child: Padding(
+          padding: const EdgeInsets.symmetric(
+            horizontal: AppSizes.spaceBtwSections * 2,
+          ),
+          child: Lottie.asset(Animtaions.redDropLogo),
+        ),
+      ),
+    );
   }
 }
