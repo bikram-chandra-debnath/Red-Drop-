@@ -5,11 +5,11 @@ import 'package:red_drop/features/authentication/presentation/pages/splash_page.
 
 
   final GoRouter routers = GoRouter(
-    initialLocation: RouterPath.splash,
+    initialLocation: RouterPaths.splash,
     routes: [
       GoRoute(
-        name: RouterName.splash,
-        path: RouterPath.splash,
+        name: RouterNames.splash,
+        path: RouterPaths.splash,
         builder: (context, state) => SplashPage(),
       ),
     ],
