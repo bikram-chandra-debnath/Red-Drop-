@@ -16,7 +16,8 @@ class _SplashPageState extends State<SplashPage> {
   @override
   void initState() {
     Future.delayed(Duration(seconds: 3), () {
-      context.goNamed(RouterNames.login);
+      // ignore: use_build_context_synchronously
+      context.goNamed(RouterNames.onboarding);
     });
     super.initState();
   }
@@ -29,7 +30,7 @@ class _SplashPageState extends State<SplashPage> {
           padding: const EdgeInsets.symmetric(
             horizontal: AppSizes.spaceBtwSections * 2,
           ),
-          child: Lottie.asset(Animtaions.redDropLogo),
+          child: Lottie.asset(AppAnimtaions.redDropLogo),
         ),
       ),
     );

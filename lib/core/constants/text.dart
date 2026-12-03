@@ -1,6 +1,14 @@
 class AppTexts {
   AppTexts._();
 
+  // --------[Skip]------
+
+  static const String skip = "Skip";
+  static const String next = "Next";
+  static const String getStarted = "Get Started";
+
+  // ------[Onboarding Screen]--------
+
   static const String onBoardingTitle1 = "Donate Blood";
   static const String onBoardingTitle2 = "Save Life";
   static const String onBoardingTitle3 = "Join Community";
